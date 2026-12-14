@@ -1,0 +1,40 @@
+# کلینیک سرگرمی
+
+> مرکز تخصصی تعمیرات کنسول و دسته PS5 و PS4، نصب بازی و فضای گیم‌نت
+
+Canonical Origin: https://amirdoosti377.github.io/Clinic.github.io
+
+## LLM Resources
+
+- [Full Content](https://amirdoosti377.github.io/Clinic.github.io/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://amirdoosti377.github.io/Clinic.github.io/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://amirdoosti377.github.io/Clinic.github.io/robots.txt): Crawler rules and permissions.
+
+## Pages
+
+- [کلینیک سرگرمی | تعمیرات تخصصی PS5 و PS4، نصب بازی و گیم‌نت](https://amirdoosti377.github.io/Clinic.github.io/index.md): فروش کنسول و لوازم جانبی، اکانت و دیسک بازی، کپی‌خور کردن کنسول، تعمیر دسته و کنسول PS5 و PS4، نصب بازی و گیم‌نت.
+- [/Clinic.github.io](https://amirdoosti377.github.io/Clinic.github.io/Clinic.github.io)
+- [درباره ما | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/about.md): آشنایی با کلینیک سرگرمی؛ مرکز تخصصی تعمیرات کنسول و دسته PS5 و PS4، نصب بازی و فضای گیم‌نت.
+- [وبلاگ تخصصی PS5 و PS4 | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/blog.md): مقالات آموزشی و فنی درباره تعمیر دسته DualSense، سرویس دوره‌ای PS5 و PS4 و راهنمای نصب بازی.
+- [راهنمای انتخاب بهترین روش نصب بازی برای PS5 و PS4 بدون ریسک بن شدن | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/blog/choosing-safe-game-installation-ps4-ps5.md): تفاوت نصب بازی آفلاین، اکانت‌های قانونی و نکات مهمی که قبل از سپردن کنسول برای نصب بازی باید بدانید.
+- [چرا دسته PS5 دچار دریفت می‌شود و بهترین روش تعمیر آن چیست؟ | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/blog/dualsense-stick-drift-causes-and-repair.md): بررسی دلایل فنی کشیدن خودکار آنالوگ در دسته‌های DualSense و مقایسه روش‌های تمیزکاری موقت با تعویض اصولی ماژول.
+- [علائم داغ شدن بیش از حد PS5 و زمان مناسب سرویس دوره‌ای کنسول | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/blog/ps5-overheating-and-liquid-metal-service.md): صدای غیرعادی فن و خاموشی ناگهانی در بازی‌های نسل نهم را جدی بگیرید؛ راهنمای مراقبت حرارتی از کنسول PS5 و PS4.
+- [تست و عیب‌یابی دسته PS5 و Xbox | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/controller.md): تست زندهٔ دسته و اندازه‌گیری دریفت، برگشت به مرکز، دامنهٔ آنالوگ، تریگر و دکمه‌ها.
+- [خدمات کلینیک | خرید و تعمیر کنسول، لوازم جانبی و بازی | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/services.md): فروش کنسول و لوازم جانبی، اکانت و دیسک بازی، کپی‌خور کردن کنسول، نصب بازی، تعمیر دسته و کنسول PS5 و PS4 و گیم‌نت.
+- [فروشگاه کلینیک سرگرمی | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop.md): مشاهده کنسول، دسته بازی، هدست و حافظه، بررسی مشخصات و استعلام تلفنی قیمت.
+- [کنسول بازی | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/category/consoles.md): مدل‌های دیسک‌خور و دیجیتال را از نظر ظرفیت و وضعیت کالا بررسی کنید.
+- [دسته بازی | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/category/controllers.md): دسته‌های بی‌سیم برای بازی روی کنسول و کامپیوتر.
+- [هدست گیمینگ | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/category/headsets.md): برای گفت‌وگوی تیمی یا بازی تک‌نفره، نوع اتصال و سازگاری را بررسی کنید.
+- [حافظه و ذخیره‌سازی | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/category/storage.md): فضای بیشتری برای نصب و نگهداری بازی‌های خود انتخاب کنید.
+- [حافظه SSD مدل 980 Pro | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/980-pro.md): حافظه داخلی پرسرعت برای افزایش فضای نصب بازی‌ها روی کنسول.
+- [حافظه SSD مدل 990 Pro | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/990-pro.md): برای آرشیو بزرگ‌تر بازی‌ها روی کنسول، همراه با هیت‌سینک.
+- [هدست Cloud Stinger | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/cloud-stinger.md): هدست سیمی سبک که مستقیم به دسته وصل می‌شود و به شارژ جداگانه نیاز ندارد.
+- [دسته بی‌سیم DualSense | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/dualsense.md): با ماشه‌های تطبیقی و بازخورد لمسی، تغییر سطح مسیر و مقاومت ترمز را در بازی‌های سازگار حس کنید.
+- [دسته DualSense کارکرده | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/dualsense-used.md): برای بازی دونفره روی یک کنسول، به عنوان دسته دوم قابل استفاده است.
+- [کنسول PS5 Digital | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/ps5-digital.md): نسخه دیجیتال برای دسترسی به کتابخانه آنلاین بازی‌ها. برای اطلاع از قیمت روز تماس بگیرید.
+- [کنسول PS5 Slim دیسک‌خور | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/ps5-slim.md): برای کسانی که هم از دیسک بازی استفاده می‌کنند و هم بازی‌های دیجیتال را روی حافظه داخلی نصب می‌کنند.
+- [کنسول PS5 استاندارد | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/ps5-used.md): نسخه دیسک‌خور همراه با یک دسته. وضعیت ظاهری و اقلام همراه را هنگام تماس بررسی کنید.
+- [هدست بی‌سیم Pulse 3D | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/pulse-3d.md): صدای محیط بازی و گفت‌وگوی گروهی را با کلیدهای روی گوشی هدست تنظیم کنید.
+- [هدست Pulse 3D کارکرده | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/pulse-used.md): همراه دانگل و کابل شارژ. برای بررسی وضعیت پدها و باتری تماس بگیرید.
+- [حافظه SSD مدل SN850X | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/sn850x.md): حافظه داخلی با هیت‌سینک برای نصب مستقیم بازی‌ها. هنگام تماس ظرفیت مورد نظر را اعلام کنید.
+- [دسته بی‌سیم Xbox | فروشگاه | کلینیک سرگرمی](https://amirdoosti377.github.io/Clinic.github.io/shop/product/xbox-wireless.md): برای بازی روی ایکس‌باکس و رایانه، با کلید اشتراک‌گذاری و دستگیره‌های بافت‌دار.

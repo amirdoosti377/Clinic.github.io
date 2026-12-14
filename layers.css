@@ -1,0 +1,2 @@
+/* Explicit CSS cascade precedence between Tailwind CSS v4 and Vuetify 4 */
+@layer tailwind-theme, tailwind-reset, vuetify-core, vuetify-components, vuetify-overrides, vuetify-utilities, tailwind-utilities, vuetify-final;

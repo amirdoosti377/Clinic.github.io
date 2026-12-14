@@ -1,0 +1,1 @@
+import{nn as e}from"#entry";var t=e(()=>{});export{t as default};

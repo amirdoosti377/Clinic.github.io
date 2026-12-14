@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{H as e,Qn as t,dr as n,pr as r}from"#entry";var i=e({eager:Boolean},`lazy`);function a(e,i){let a=n(!1),o=r(()=>a.value||e.eager||i.value);t(i,()=>a.value=!0);function s(){e.eager||(a.value=!1)}return{isBooted:a,hasContent:o,onAfterLeave:s}}export{a as n,i as t};
